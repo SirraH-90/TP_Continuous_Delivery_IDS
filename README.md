@@ -55,3 +55,4 @@ Le script transfère le projet sans les caches Python ni les environnements virt
 ## Important
 
 Le modèle est pédagogique et entraîné sur des données synthétiques générées pour ce TP. Il ne constitue pas un IDS validé et ne doit pas être utilisé pour protéger un réseau réel.
+# CD deployment verification
